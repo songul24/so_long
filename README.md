@@ -50,4 +50,4 @@ Requires `cc`, `make`, X11 and Xext (`sudo apt install libx11-dev libxext-dev`).
 
 ## Author
 
-Made by [machaouk](https://github.com/songul24) as part of the 42 curriculum.
+Made by [machaouk](https://github.com/machaouk) as part of the 42 curriculum.
